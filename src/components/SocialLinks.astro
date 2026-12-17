@@ -1,0 +1,14 @@
+---
+import { activeSocial } from '../config';
+const { label = 'Follow along' } = Astro.props;
+---
+{activeSocial.length > 0 && (
+  <nav class="social" aria-label="Social media">
+    <span>{label}:</span>
+    <ul>
+      {activeSocial.map((s) => (
+        <li><a href={s.url} rel="me noopener" target="_blank">{s.name}</a></li>
+      ))}
+    </ul>
+  </nav>
+)}

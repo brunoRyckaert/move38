@@ -1,0 +1,64 @@
+# Move 38
+
+*Everyone talks about the move the machine made. This is about what the human does next.*
+
+A blog and living project about how we respond once AI has surprised us: not one action,
+but the way we work, learn and live from then on. Built with [Astro](https://astro.build)
+and published on GitHub Pages.
+
+## Run it locally
+
+Needs Node 22.23 or newer.
+
+```sh
+npm install
+npm run dev      # http://localhost:4321/move38/
+npm run build    # static site in dist/
+npm run check    # type-check .astro and .ts files
+```
+
+## Write a post
+
+Add a Markdown file to `src/content/posts/`. The file name becomes the URL
+(`the-fifteen-minute-pause.md` → `/posts/the-fifteen-minute-pause/`).
+
+```md
+---
+title: 'Stoics on AI, part 1: what is up to you'
+description: 'One sentence shown in lists, RSS and link previews.'
+date: 2027-01-07
+type: Reflection        # Story | Research | Experiment | Reflection | Reader contribution | Expert perspective
+series: Stoics on AI    # optional
+draft: true             # drafts are not built; remove when ready
+social:                 # optional: where the post is discussed
+  - name: LinkedIn
+    url: https://www.linkedin.com/posts/...
+---
+
+Your post here.
+
+<div class="try">
+
+**Try this.** The practical step for the week.
+
+</div>
+```
+
+Revising a published post? Add `updated: YYYY-MM-DD`. The full history stays in Git.
+
+## Social links
+
+Fill in the handles in `src/config.ts`. Empty entries stay hidden.
+
+## Deploy
+
+Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
+One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
+**Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
+
+The site is served at `https://<user>.github.io/move38/`. Set the user name in `astro.config.mjs`.
+For a custom domain, add `public/CNAME` and set `SITE_URL` and `BASE_PATH=/` in the workflow.
+
+## License
+
+Code: [MIT](LICENSE). Writing: [CC BY 4.0](LICENSE-CONTENT.md).

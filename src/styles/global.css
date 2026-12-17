@@ -1,0 +1,90 @@
+:root {
+  --bg: #fbf8f2;
+  --fg: #1c1a17;
+  --muted: #6b645a;
+  --line: #e6dfd2;
+  --accent: #9a4a1f;
+  --board: #e2c48f;
+  --grid: #8a6b3c;
+  --stone-dark: #1c1a17;
+  --stone-light: #fbf8f2;
+  --try-bg: #f3ecdf;
+  --serif: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17150f;
+    --fg: #ece6da;
+    --muted: #a59d8f;
+    --line: #322d24;
+    --accent: #e39a6b;
+    --board: #b8955c;
+    --grid: #5e4a2a;
+    --stone-dark: #0d0c0a;
+    --stone-light: #f4efe6;
+    --try-bg: #221f17;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 0 1.25rem;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1rem/1.65 var(--serif);
+}
+a { color: var(--accent); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+h1, h2, h3 { font-family: var(--sans); line-height: 1.2; letter-spacing: -0.01em; }
+h1 { font-size: 2rem; margin: 0 0 0.5rem; }
+h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: 0.5rem; }
+
+.site-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  padding: 1.25rem 0; border-bottom: 1px solid var(--line); margin-bottom: 2.5rem;
+  font-family: var(--sans);
+}
+.brand { display: flex; align-items: center; gap: 0.55rem; color: var(--fg); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+.site-header nav { display: flex; gap: 1.1rem; font-size: 0.9rem; }
+.site-header nav a { color: var(--muted); text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current='page'] { color: var(--fg); }
+
+.hero { margin-bottom: 3rem; }
+.hero h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); }
+.kicker, .meta { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 0.6rem; }
+.lede { font-size: 1.1rem; color: var(--muted); }
+.button {
+  display: inline-block; font-family: var(--sans); font-size: 0.9rem; font-weight: 600;
+  background: var(--fg); color: var(--bg); padding: 0.6rem 1.1rem; border-radius: 999px; text-decoration: none;
+}
+.section-title { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+.post-list { list-style: none; padding: 0; margin: 0; }
+.post-list li { border-top: 1px solid var(--line); }
+.post-list a { display: block; padding: 1.1rem 0; color: inherit; text-decoration: none; }
+.post-list .meta { display: block; margin-bottom: 0.25rem; }
+.post-list .title { display: block; font-family: var(--sans); font-weight: 650; font-size: 1.15rem; }
+.post-list a:hover .title { color: var(--accent); }
+.post-list .desc { display: block; color: var(--muted); }
+
+.share { margin-top: 3rem; padding: 1.25rem 1.5rem; background: var(--try-bg); border-radius: 12px; }
+.share h2 { margin-top: 0; }
+
+.post header { margin-bottom: 2rem; }
+.byline { color: var(--muted); margin: 0; font-style: italic; }
+.prose blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--board); color: var(--muted); }
+.prose img { max-width: 100%; height: auto; }
+.try { background: var(--try-bg); border-left: 4px solid var(--stone-dark); padding: 0.4rem 1.25rem; margin: 2rem 0; border-radius: 0 10px 10px 0; }
+.principles li { margin-bottom: 0.6rem; }
+.post-footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 0.9rem; }
+
+.social { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
+.social ul { display: flex; flex-wrap: wrap; gap: 0.9rem; list-style: none; padding: 0; margin: 0; }
+
+.site-footer { margin: 4rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }

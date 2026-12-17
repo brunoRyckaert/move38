@@ -1,0 +1,12 @@
+---
+// A corner of a Go board: one dark stone (37) and the white reply beside it (38).
+const { size = 28 } = Astro.props;
+---
+<svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" class="logo">
+  <rect x="1" y="1" width="30" height="30" rx="4" fill="var(--board)" />
+  <g stroke="var(--grid)" stroke-width="1">
+    <path d="M8 4v24M16 4v24M24 4v24M4 8h24M4 16h24M4 24h24" />
+  </g>
+  <circle cx="16" cy="16" r="5.6" fill="var(--stone-dark)" />
+  <circle cx="24" cy="16" r="5.6" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1.2" />
+</svg>

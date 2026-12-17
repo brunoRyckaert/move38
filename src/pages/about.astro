@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../config';
+
+const principles = [
+  ['Move 38 is a way of playing, not a single move.', 'The focus is ongoing behaviour after the surprise, not one-off tricks or tools.'],
+  ['AI is an ally, not an adversary.', 'Embrace it as a tool that makes us better at our work and richer as people. Refusing to engage is self-sabotage.'],
+  ['Question the inherited rules.', 'When AI does something unexpected, ask whether it would actually fail or just breaks a rule nobody examined.'],
+  ['Honest, not hype.', 'Name the wins and the costs. Transitions hurt people, and some responses, like Lee Sedol stepping away, are valid too.'],
+  ['Learn from history.', 'Steam, electricity and the internet all reshaped work; the ones who came out ahead learned to work with the new tool.'],
+  ['Work in public, never finished.', 'Publish early, revise openly, and let the project evolve as understanding grows.'],
+  ['Grow together.', "Readers' experiences shape the project. Ideas spread from machines to people and from person to person."],
+];
+---
+<Base title="About" description="What Move 38 is, who it's for, and the principles behind it.">
+  <article class="prose">
+    <h1>About</h1>
+    <p class="lede">
+      In 2016, AlphaGo played Move 37 against Lee Sedol, a move no human would have played. Lee took
+      nearly fifteen minutes to answer it. That answer was Move 38.
+      <a href={href('posts/the-fifteen-minute-pause/')}>Read the full story.</a>
+    </p>
+    <p>
+      Move 37 is the surprise. Move 38 is the way we play from then on. My own Move 37 happened at work,
+      as a software developer. This site is my Move 38, worked out in public.
+    </p>
+
+    <h2>Who it's for</h2>
+    <p>
+      Anyone whose work or life AI will touch, which sooner or later is almost everyone. That includes
+      people outside knowledge work: drivers, care workers, tradespeople, retail and warehouse staff. My
+      perspective starts as a developer, but that isn't where the audience ends.
+    </p>
+
+    <h2>Principles</h2>
+    <ol class="principles">
+      {principles.map(([head, body]) => <li><strong>{head}</strong> {body}</li>)}
+    </ol>
+
+    <h2>Open source</h2>
+    <p>
+      This site is built in the open. The code is MIT licensed and the writing is
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: share it and build on it, with credit.
+      Every revision of every post is in the project's history.
+    </p>
+  </article>
+</Base>
