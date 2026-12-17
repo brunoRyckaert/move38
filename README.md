@@ -56,10 +56,23 @@ Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
 One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
 **Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
 
-The address is derived from the repository the workflow runs in, so a fork deploys to its own
-GitHub Pages address: `https://<owner>.github.io/<repo>/`. For a custom domain, add `public/CNAME`
-and set `SITE_URL` (e.g. `https://example.com`) and `BASE_PATH=/` in the workflow. Local builds
-use `http://localhost:4321/`.
+The address is derived from the repository the workflow runs in, so it needs no configuration:
+the site is served at `https://<owner>.github.io/<repo>/` (or `https://<owner>.github.io/` for a
+repository named `<owner>.github.io`). Local builds use `http://localhost:4321/`.
+
+### Custom domain
+
+1. Point the domain's DNS at GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)).
+2. In **Settings → Pages → Custom domain**, enter the domain and save. Don't commit a
+   `public/CNAME` file: with GitHub Actions deploys it is ignored, and the setting is what counts.
+3. In **Settings → Secrets and variables → Actions → Variables**, add two repository variables:
+   - `SITE_URL`: the full address, e.g. `https://example.com`
+   - `BASE_PATH`: `/`
+4. Re-run the deploy workflow (or push to `main`).
+
+If the variables are unset or empty, the build falls back to the GitHub Pages address above.
+Variables and the Pages domain aren't copied to forks, so a fork deploys to its own
+`github.io` address until its owner sets their own.
 
 ## License
 

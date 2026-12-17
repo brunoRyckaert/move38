@@ -20,10 +20,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: withastro/action@v6
-        # Uncomment once a custom domain is set up (and add public/CNAME):
-        # env:
-        #   SITE_URL: https://move38.example
-        #   BASE_PATH: /
+        # Optional repository variables for a custom domain (see README → Deploy).
+        # Left unset, the site builds for https://<owner>.github.io/<repo>/.
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          BASE_PATH: ${{ vars.BASE_PATH }}
 
   deploy:
     needs: build
