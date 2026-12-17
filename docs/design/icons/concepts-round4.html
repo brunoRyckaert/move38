@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;padding:28px;font-family:system-ui,sans-serif;background:#eef1f8;color:#101b3d}
+h1{font-size:26px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:#fff;border-radius:16px;padding:18px}
+.card h2{font-size:17px;margin:0 0 4px}.card p{margin:0 0 12px;font-size:13px;color:#4d5878;min-height:34px}
+.row{display:flex;align-items:center;gap:18px}
+.dark{background:#15142a;border-radius:10px;padding:10px;display:flex;gap:12px;align-items:center}
+.tab{display:flex;align-items:center;gap:6px;background:#dfe5f5;border-radius:8px 8px 0 0;padding:6px 10px;font-size:12px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:750;font-size:18px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a7a"/><stop offset=".5" stop-color="#1f4fd8"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+<radialGradient id="ws" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d7e3f7"/></radialGradient>
+<radialGradient id="bs" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#3a4a78"/><stop offset="1" stop-color="#0b1433"/></radialGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1a4a"/><stop offset=".55" stop-color="#1a3fae"/><stop offset="1" stop-color="#0a6f8c"/></linearGradient>
+<linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1433"/><stop offset="1" stop-color="#1f4fd8"/></linearGradient>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f4fd8"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+</defs></svg>
+<h1>Move 38 icon concepts, round 4: mixing 7c and 7d (shown at 96, 32 and 16 px, on light and dark)</h1>
+<div class="grid" id="grid"></div>
+<script>
+const icons = {"M1 · Deep gradient": ["7d's halo and layout on a deeper version of the site gradient, with 7c's gradient 38.", "<rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"7\" fill=\"url(#gd)\"/><g stroke=\"#fff\" stroke-opacity=\".25\" stroke-width=\"1\"><path d=\"M10 3v26M22 3v26M3 10h26M3 22h26\"/></g><circle cx=\"9.5\" cy=\"22.5\" r=\"6\" fill=\"url(#bs)\" stroke=\"#5a6ba3\" stroke-opacity=\".7\" stroke-width=\".7\"/><text x=\"9.5\" y=\"25\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"700\" font-size=\"6.8\" fill=\"#fff\" fill-opacity=\".85\" letter-spacing=\"-.4\">37</text><circle cx=\"19.5\" cy=\"12.5\" r=\"11\" fill=\"#7fe3f2\" fill-opacity=\".38\"/><circle cx=\"19.5\" cy=\"12.5\" r=\"8.8\" fill=\"url(#ws)\"/><text x=\"19.5\" y=\"16.5\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"11\" fill=\"url(#gt)\" fill-opacity=\"1\" letter-spacing=\"-.4\">38</text>"], "M2 · Navy to blue": ["Starts dark like 7c in the top-left, opens up to bright blue. Cyan halo on 38.", "<rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"7\" fill=\"url(#gm)\"/><g stroke=\"#7fa6ff\" stroke-opacity=\".4\" stroke-width=\"1\"><path d=\"M10 3v26M22 3v26M3 10h26M3 22h26\"/></g><circle cx=\"9.5\" cy=\"22.5\" r=\"6\" fill=\"url(#bs)\" stroke=\"#5a6ba3\" stroke-opacity=\".7\" stroke-width=\".7\"/><text x=\"9.5\" y=\"25\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"700\" font-size=\"6.8\" fill=\"#fff\" fill-opacity=\".85\" letter-spacing=\"-.4\">37</text><circle cx=\"19.5\" cy=\"12.5\" r=\"11\" fill=\"#7fe3f2\" fill-opacity=\".38\"/><circle cx=\"19.5\" cy=\"12.5\" r=\"8.8\" fill=\"url(#ws)\"/><text x=\"19.5\" y=\"16.5\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"11\" fill=\"url(#gt)\" fill-opacity=\"1\" letter-spacing=\"-.4\">38</text>"], "M3 · Midnight blue": ["One step lighter than 7c: solid midnight blue with cyan grid lines.", "<rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#1a2d78\"/><g stroke=\"#4fd1df\" stroke-opacity=\".4\" stroke-width=\"1\"><path d=\"M10 3v26M22 3v26M3 10h26M3 22h26\"/></g><circle cx=\"9.5\" cy=\"22.5\" r=\"6\" fill=\"#0b1433\" stroke=\"#5a6ba3\" stroke-opacity=\".7\" stroke-width=\".7\"/><text x=\"9.5\" y=\"25\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"700\" font-size=\"6.8\" fill=\"#c9d3f0\" fill-opacity=\".85\" letter-spacing=\"-.4\">37</text><circle cx=\"19.5\" cy=\"12.5\" r=\"11\" fill=\"#7fe3f2\" fill-opacity=\".38\"/><circle cx=\"19.5\" cy=\"12.5\" r=\"8.8\" fill=\"url(#ws)\"/><text x=\"19.5\" y=\"16.5\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"11\" fill=\"url(#gt)\" fill-opacity=\"1\" letter-spacing=\"-.4\">38</text>"], "M4 · 7d with gradient 38": ["Closest to 7d: the bright site gradient, plus the gradient-coloured 38 from 7c.", "<rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"7\" fill=\"url(#g)\"/><g stroke=\"#fff\" stroke-opacity=\".3\" stroke-width=\"1\"><path d=\"M10 3v26M22 3v26M3 10h26M3 22h26\"/></g><circle cx=\"9.5\" cy=\"22.5\" r=\"6\" fill=\"url(#bs)\" stroke=\"#5a6ba3\" stroke-opacity=\".7\" stroke-width=\".7\"/><text x=\"9.5\" y=\"25\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"700\" font-size=\"6.8\" fill=\"#fff\" fill-opacity=\".85\" letter-spacing=\"-.4\">37</text><circle cx=\"19.5\" cy=\"12.5\" r=\"11\" fill=\"#7fe3f2\" fill-opacity=\".38\"/><circle cx=\"19.5\" cy=\"12.5\" r=\"8.8\" fill=\"url(#ws)\"/><text x=\"19.5\" y=\"16.5\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-weight=\"800\" font-size=\"11\" fill=\"url(#gt)\" fill-opacity=\"1\" letter-spacing=\"-.4\">38</text>"]};
+const grid=document.getElementById('grid');
+for (const [name,[desc,svg]] of Object.entries(icons)) {
+  const s=(n)=>`<svg width="${n}" height="${n}" viewBox="0 0 32 32">${svg}</svg>`;
+  grid.insertAdjacentHTML('beforeend',`<div class="card"><h2>${name}</h2><p>${desc}</p>
+  <div class="row">${s(96)}<div style="display:flex;flex-direction:column;gap:10px">
+  <div class="brand">${s(30)} Move 38</div><div class="tab">${s(16)} Move 38 · what the human…</div>
+  <div class="dark">${s(32)}${s(16)}</div></div></div></div>`);
+}
+</script></body></html>
