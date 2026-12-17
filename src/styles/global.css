@@ -216,3 +216,21 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
   border-top: 1px solid var(--line); font-family: var(--sans); font-size: 0.9rem;
 }
 .principle-nav a:last-child { text-align: right; }
+
+.principles-aside { margin-top: 2rem; color: var(--muted); font-size: 0.95rem; }
+
+.ways {
+  list-style: none; padding: 0; margin: 1.25rem 0 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem;
+}
+.ways li { display: flex; flex-direction: column; padding: 1.2rem 1.25rem; border-radius: 16px; background: var(--try-bg); }
+.ways .way-links { margin-top: auto; padding-top: 0.7rem; }
+.ways h3 { font-size: 1rem; margin: 0.8rem 0 0.35rem; }
+.ways p { margin: 0; font-size: 0.92rem; line-height: 1.55; color: var(--muted); }
+.ways p.way-links { font-family: var(--sans); font-size: 0.85rem; }
+.way-icon {
+  display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%;
+  background: var(--grad); color: #fff;
+}
+.way-icon svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ways .way-links a { white-space: nowrap; }

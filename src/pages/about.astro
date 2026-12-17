@@ -2,6 +2,29 @@
 import Base from '../layouts/Base.astro';
 import { href } from '../config';
 
+// How the project itself is run. Separate from the principles, which are about living with AI.
+const ways = [
+  {
+    icon: 'draft',
+    title: 'Never finished',
+    body: 'I publish early, while ideas are still rough, and revise in the open. Every page is a working draft, and every change stays visible.',
+    links: [{ label: 'Project history', url: 'https://github.com/brunoRyckaert/move38/commits/main' }],
+  },
+  {
+    icon: 'people',
+    title: 'Shaped by others',
+    body: "I hope readers will share their Move 37 moments, and I'd like psychologists, historians and researchers to add their view. My intention is to credit anyone who shapes a post.",
+  },
+  {
+    icon: 'open',
+    title: 'Open to build on',
+    body: 'Share it, change it and build on it, with credit. The code and the writing are both openly licensed.',
+    links: [
+      { label: 'Code: MIT', url: 'https://opensource.org/license/mit' },
+      { label: 'Writing: CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/' },
+    ],
+  },
+];
 ---
 <Base title="About" description="What Move 38 is, who it's for, and the principles behind it.">
   <article class="prose">
@@ -25,15 +48,24 @@ import { href } from '../config';
     <h2>Principles</h2>
     <p>
       Seven principles shape how I try to live and work with AI, from treating it as an ally to staying the one who decides.{' '}
-      <a href={href('principles/')}>Read the principles and how this project works →</a>
+      <a href={href('principles/')}>Read the principles →</a>
     </p>
 
-    <h2>Open source</h2>
-    <p>
-      This site is built in the open. The code is licensed under the{' '}
-      <a href="https://opensource.org/license/mit">MIT License</a> and the writing under{' '}
-      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: share it and build on it, with credit.
-      Every revision of every post is in the project's history.
-    </p>
+    <h2 id="how-this-project-works">How this project works</h2>
+    <p>The principles are about living with AI. These are about how I run this site.</p>
   </article>
+  <ul class="ways">
+    {ways.map((w) => (
+      <li>
+        <span class="way-icon" aria-hidden="true">
+          {w.icon === 'draft' && <svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z" /><path d="M13 7l4 4" /></svg>}
+          {w.icon === 'people' && <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6" /><path d="M15 14.2c.6-.1 1.3-.2 2-.2 2.8 0 4 2 4 5" /></svg>}
+          {w.icon === 'open' && <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5" /><path d="M16 7l5 5-5 5" /><path d="M14 4l-4 16" /></svg>}
+        </span>
+        <h3>{w.title}</h3>
+        <p>{w.body}</p>
+        {w.links && <p class="way-links">{w.links.map((l, i) => <>{i > 0 && ' · '}<a href={l.url}>{l.label}</a></>)}</p>}
+      </li>
+    ))}
+  </ul>
 </Base>

@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PrincipleCards from '../../components/PrincipleCards.astro';
 import { getPrinciples } from '../../principles';
+import { href } from '../../config';
 
 const principles = await getPrinciples();
 ---
@@ -13,17 +14,8 @@ const principles = await getPrinciples();
   </p>
   <PrincipleCards principles={principles} />
 
-  <section class="prose how-it-works">
-    <h2>How this project works</h2>
-    <p>
-      <strong>In public, never finished.</strong> I publish early, while ideas are still rough, and
-      revise openly. Every page is a working draft, and every change is in the{' '}
-      <a href="https://github.com/brunoRyckaert/move38">project's history</a>.
-    </p>
-    <p>
-      <strong>Shaped by readers and experts.</strong> I hope readers will share their own Move 37
-      moments, and I'd like to invite psychologists, historians and researchers to add their
-      perspective. When someone helps shape a post, my intention is to say so.
-    </p>
-  </section>
+  <p class="principles-aside">
+    These are about living with AI. For how I run the project itself, see{' '}
+    <a href={href('about/#how-this-project-works')}>how this project works</a>.
+  </p>
 </Base>
