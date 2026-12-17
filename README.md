@@ -56,8 +56,10 @@ Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
 One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
 **Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
 
-The site is served at `https://brunoryckaert.github.io/move38/`.
-For a custom domain, add `public/CNAME` and set `SITE_URL` and `BASE_PATH=/` in the workflow.
+The address is derived from the repository the workflow runs in, so a fork deploys to its own
+GitHub Pages address: `https://<owner>.github.io/<repo>/`. For a custom domain, add `public/CNAME`
+and set `SITE_URL` (e.g. `https://example.com`) and `BASE_PATH=/` in the workflow. Local builds
+use `http://localhost:4321/`.
 
 ## License
 
