@@ -10,7 +10,7 @@ So I've chosen to treat AI as an ally. Not a rival to beat, and not an enemy to 
 
 Refusing to engage doesn't protect anyone. The tools keep improving whether I use them or not. Staying away just means I understand them less, and someone else learns to use them first. As the saying goes, AI probably won't take your job, but someone using AI might.
 
-An ally isn't a boss, though. Working with AI still means using my own judgement about what to trust, what to check and what to keep doing myself. I'll write more about where that line sits.
+An ally isn't a boss, though. Working with AI still means I make the calls, which is the next principle.
 
 <div class="try">
 
