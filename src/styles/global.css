@@ -28,7 +28,7 @@
   }
 }
 * { box-sizing: border-box; }
-html, body { overflow-x: hidden; }
+html { overflow-x: clip; }
 html { font-size: 112.5%; }
 body {
   margin: 0 auto;
