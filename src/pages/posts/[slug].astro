@@ -18,7 +18,7 @@ const { title, description, date, updated, type, series, social } = post.data;
   <article class="post">
     <header>
       <p class="meta">
-        <time datetime={date.toISOString()}>{fmt.format(date)}</time> · {type}{series && ` · ${series}`}
+        <span class={`chip chip-${type.toLowerCase().replace(/\s+/g, '-')}`}>{type}</span> <time datetime={date.toISOString()}>{fmt.format(date)}</time>{series && ` · ${series}`}
         {updated && <> · revised <time datetime={updated.toISOString()}>{fmt.format(updated)}</time></>}
       </p>
       <h1>{title}</h1>
