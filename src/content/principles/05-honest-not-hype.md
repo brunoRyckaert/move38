@@ -1,5 +1,5 @@
 ---
-number: 4
+number: 5
 title: 'Honest, not hype'
 summary: 'Name the wins and the costs. Transitions hurt people, and not every response is a triumph.'
 ---

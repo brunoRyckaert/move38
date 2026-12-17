@@ -1,5 +1,5 @@
 ---
-number: 5
+number: 6
 title: 'Learn from history'
 summary: 'Steam, electricity and the internet all reshaped work. Those who learned the new tool came out ahead.'
 ---

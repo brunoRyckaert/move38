@@ -1,5 +1,5 @@
 ---
-number: 7
+number: 8
 title: "Don't adapt alone"
 summary: "Learn from other people's experiences. Ideas spread from person to person."
 ---

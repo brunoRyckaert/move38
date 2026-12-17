@@ -1,5 +1,5 @@
 ---
-number: 6
+number: 7
 title: 'Keep revising'
 summary: 'Treat your skills and opinions as drafts, not finished work.'
 ---

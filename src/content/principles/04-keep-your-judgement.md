@@ -1,5 +1,5 @@
 ---
-number: 3
+number: 4
 title: 'Keep your judgement'
 summary: 'A human stays in the loop. AI can propose, but a person owns the choice and its consequences.'
 ---

@@ -19,7 +19,7 @@ const posts = defineCollection({
   }),
 });
 
-// The seven principles behind Move 38. One file per principle; `number` sets the order.
+// The principles behind Move 38. One file per principle; `number` sets the order.
 const principles = defineCollection({
   loader: glob({ base: './src/content/principles', pattern: '**/*.md' }),
   schema: z.object({
