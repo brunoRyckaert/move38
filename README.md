@@ -12,7 +12,7 @@ Needs Node 22.23 or newer.
 
 ```sh
 npm install
-npm run dev      # http://localhost:4321/move38/
+npm run dev      # http://localhost:4321/
 npm run build    # static site in dist/
 npm run check    # type-check .astro and .ts files
 ```
@@ -56,8 +56,34 @@ Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
 One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
 **Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
 
-The site is served at `https://brunoryckaert.github.io/move38/`.
-For a custom domain, add `public/CNAME` and set `SITE_URL` and `BASE_PATH=/` in the workflow.
+The workflow reads the address from the repository's Pages settings, so it needs no
+configuration: the site is served at `https://<owner>.github.io/<repo>/` (or
+`https://<owner>.github.io/` for a repository named `<owner>.github.io`). Local builds use
+`http://localhost:4321/`.
+
+### Custom domain
+
+1. Point the domain's DNS at GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)).
+   It's worth [verifying the domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages)
+   too, so nobody else can take it over.
+2. In **Settings → Pages → Custom domain**, enter the domain and save. Don't commit a
+   `public/CNAME` file: with GitHub Actions deploys it is ignored, and the setting is what counts.
+   HTTPS is handled by GitHub: once the DNS check passes, it requests a free certificate (from
+   Let's Encrypt) and renews it for you. That can take up to 24 hours; when it's ready, tick
+   **Enforce HTTPS** on the same page.
+3. Re-run the deploy workflow (or push to `main`). The build picks up the domain from the Pages
+   settings and serves the site from its root.
+
+To build for a different address than the Pages settings give, add repository variables in
+**Settings → Secrets and variables → Actions → Variables**: `SITE_URL` (the full address with
+`https://`, e.g. `https://example.com`) and, only if the site lives in a subfolder, `BASE_PATH`
+(e.g. `/blog`). Unset or empty variables are ignored.
+
+### Forks
+
+Pages settings and variables aren't copied to forks, so a fork deploys to its own `github.io`
+address. In the fork, enable workflows in the **Actions** tab, set **Settings → Pages → Source**
+to **GitHub Actions**, and update the owner-specific details in `src/config.ts` and the About page.
 
 ## License
 
