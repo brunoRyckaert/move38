@@ -1,15 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import { href } from '../config';
 
-const principles = [
-  ['Move 38 is a way of playing, not a single move.', 'The focus is ongoing behaviour after the surprise, not one-off tricks or tools.'],
-  ['AI is an ally, not an adversary.', 'Embrace it as a tool that makes us better at our work and richer as people. Refusing to engage is self-sabotage.'],
-  ['Question the inherited rules.', 'When AI does something unexpected, ask whether it would actually fail or just breaks a rule nobody examined.'],
-  ['Honest, not hype.', 'Name the wins and the costs. Transitions hurt people, and some responses, like Lee Sedol stepping away, are valid too.'],
-  ['Learn from history.', 'Steam, electricity and the internet all reshaped work; the ones who came out ahead learned to work with the new tool.'],
-  ['Work in public, never finished.', 'Publish early, revise openly, and let the project evolve as understanding grows.'],
-  ['Grow together.', "Readers' experiences shape the project. Ideas spread from machines to people and from person to person."],
-];
 ---
 <Base title="About" description="What Move 38 is, who it's for, and the principles behind it.">
   <article class="prose">
@@ -31,9 +23,10 @@ const principles = [
     </p>
 
     <h2>Principles</h2>
-    <ol class="principles">
-      {principles.map(([head, body]) => <li><strong>{head}</strong> {body}</li>)}
-    </ol>
+    <p>
+      Seven principles shape how I write here, from treating AI as an ally to working in public.{' '}
+      <a href={href('principles/')}>Read the principles →</a>
+    </p>
 
     <h2>Open source</h2>
     <p>

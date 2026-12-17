@@ -1,0 +1,36 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { href } from '../../config';
+import { getPrinciples, principleSlug, type Principle } from '../../principles';
+
+export async function getStaticPaths() {
+  const all = await getPrinciples();
+  return all.map((principle, i) => ({
+    params: { slug: principleSlug(principle) },
+    props: { principle, prev: all[i - 1], next: all[i + 1] },
+  }));
+}
+
+interface Props { principle: Principle; prev?: Principle; next?: Principle }
+const { principle, prev, next } = Astro.props;
+const { Content } = await render(principle);
+const { number, title, summary, earlyDraft } = principle.data;
+---
+<Base title={title} description={summary}>
+  <article class="post principle">
+    <header>
+      <p class="kicker"><a href={href('principles/')}>Principles</a> · No. {number}</p>
+      <h1>{title}</h1>
+      <p class="lede">{summary}</p>
+    </header>
+    {earlyDraft && (
+      <p class="draft-note"><strong>Early draft.</strong> This page is a first pass and will change as my thinking does.</p>
+    )}
+    <div class="prose"><Content /></div>
+    <nav class="principle-nav" aria-label="Other principles">
+      {prev ? <a href={href(`principles/${principleSlug(prev)}/`)}>← {prev.data.number}. {prev.data.title}</a> : <span />}
+      {next ? <a href={href(`principles/${principleSlug(next)}/`)}>{next.data.number}. {next.data.title} →</a> : <span />}
+    </nav>
+  </article>
+</Base>

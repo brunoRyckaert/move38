@@ -1,0 +1,17 @@
+---
+import { href } from '../config';
+import { principleSlug, type Principle } from '../principles';
+interface Props { principles: Principle[] }
+const { principles } = Astro.props;
+---
+<ol class="principle-cards">
+  {principles.map((p) => (
+    <li>
+      <a href={href(`principles/${principleSlug(p)}/`)}>
+        <span class="num" aria-hidden="true">{p.data.number}</span>
+        <span class="title"><span class="visually-hidden">{p.data.number}. </span>{p.data.title}</span>
+        <span class="desc">{p.data.summary}</span>
+      </a>
+    </li>
+  ))}
+</ol>
