@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import SocialLinks from '../components/SocialLinks.astro';
+import ThemeSwitch from '../components/ThemeSwitch.astro';
 import { SITE, href } from '../config';
 
 interface Props { title?: string; description?: string; type?: 'website' | 'article' }
@@ -19,6 +20,13 @@ const nav = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      // Apply a saved light/dark choice before first paint, to avoid a flash. No choice = follow the device.
+      try {
+        const t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -44,6 +52,7 @@ const nav = [
           <a href={href(n.to)} aria-current={path.startsWith('/' + n.to.replace(/\/$/, '')) ? 'page' : undefined}>{n.label}</a>
         ))}
         <a href={href('rss.xml')}>RSS</a>
+        <ThemeSwitch />
       </nav>
     </header>
     <main id="main"><slot /></main>

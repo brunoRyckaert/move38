@@ -1,0 +1,33 @@
+---
+// Light / Dark / Auto. Auto follows the device setting and is the default.
+// The choice is stored in localStorage; the inline script in Base.astro applies it before first paint.
+const options = [
+  { value: 'light', label: 'Light theme', icon: '<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>' },
+  { value: 'auto', label: 'Match device theme', icon: '<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/>' },
+  { value: 'dark', label: 'Dark theme', icon: '<path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/>' },
+];
+---
+<div class="theme-switch" role="group" aria-label="Colour theme">
+  {options.map((o) => (
+    <button type="button" data-theme-value={o.value} aria-label={o.label} title={o.label} aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" set:html={o.icon} />
+    </button>
+  ))}
+</div>
+<script>
+  const KEY = 'theme';
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-theme-value]');
+  function apply(value: string) {
+    if (value === 'light' || value === 'dark') {
+      document.documentElement.dataset.theme = value;
+      localStorage.setItem(KEY, value);
+    } else {
+      delete document.documentElement.dataset.theme;
+      localStorage.removeItem(KEY);
+      value = 'auto';
+    }
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeValue === value)));
+  }
+  apply(localStorage.getItem(KEY) ?? 'auto');
+  buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.themeValue!)));
+</script>

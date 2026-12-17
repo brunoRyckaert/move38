@@ -21,8 +21,29 @@
   --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color-scheme: light dark;
 }
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0c1330;
+  --fg: #e9eefc;
+  --muted: #a3afd0;
+  --line: #223064;
+  --accent: #7fa6ff;
+  --accent-2: #4fd1df;
+  --accent-3: #22c3e6;
+  --accent-4: #5fd4e3;
+  --grad: linear-gradient(120deg, #2a4fd0, #3f7bff 50%, #12b5d6);
+  --grad-text: linear-gradient(120deg, #9bb8ff, #6fa0ff 45%, #4fd8ea);
+  --glow: radial-gradient(60% 70% at 15% 0%, rgba(63, 123, 255, 0.22), transparent 70%),
+    radial-gradient(50% 60% at 90% 10%, rgba(18, 181, 214, 0.18), transparent 70%);
+  --board: #3558b5;
+  --grid: #a9c4ff;
+  --stone-dark: #050a1f;
+  --stone-light: #f4f7ff;
+  --try-bg: #142050;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     --bg: #0c1330;
     --fg: #e9eefc;
     --muted: #a3afd0;
@@ -151,3 +172,13 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
 
 .site-footer { margin: 4rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }
 .empty { color: var(--muted); font-style: italic; }
+
+.theme-switch { display: inline-flex; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 999px; }
+.theme-switch button {
+  display: grid; place-items: center; width: 1.7rem; height: 1.7rem; padding: 0; border: 0; border-radius: 999px;
+  background: transparent; color: var(--muted); cursor: pointer;
+}
+.theme-switch button:hover { color: var(--fg); }
+.theme-switch button[aria-pressed='true'] { background: var(--grad); color: #fff; }
+.theme-switch svg { width: 0.95rem; height: 0.95rem; }
+.site-header nav { align-items: center; }
