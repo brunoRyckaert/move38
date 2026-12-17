@@ -1,10 +1,10 @@
 ---
 number: 3
-title: 'Keep your own judgement'
-summary: 'Let AI do more of the work, but stay the one who decides. And when it surprises you, ask which rule it broke.'
+title: 'Keep your judgement'
+summary: 'A human stays in the loop. AI can propose, but a person owns the choice and its consequences.'
 ---
 
-The more I hand to AI, the more one thing matters: a person stays in the loop. I let it draft, suggest, search and even decide small things. But I want to be the one who looks at the result, understands it well enough to own it, and says yes or no. If something goes wrong, "the AI did it" isn't an answer I'm willing to give.
+The more I hand to AI, the more one thing matters: a person stays in the loop. I let it draft, suggest, search and even decide small things. But I want to be the one who looks at the result, understands it well enough to own it, and says yes or no. The choice is mine, and so are its consequences. If something goes wrong, "the AI did it" isn't an answer I'm willing to give.
 
 That doesn't mean checking every comma. It means knowing which decisions are mine to make, and making sure I'm still able to make them. If I stop understanding my own work, I haven't gained a tool. I've lost a skill.
 
