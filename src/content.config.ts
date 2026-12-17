@@ -19,4 +19,16 @@ const posts = defineCollection({
   }),
 });
 
-export const collections = { posts };
+// The principles behind Move 38. One file per principle; `number` sets the order.
+const principles = defineCollection({
+  loader: glob({ base: './src/content/principles', pattern: '**/*.md' }),
+  schema: z.object({
+    number: z.number().int().positive(),
+    title: z.string(),
+    summary: z.string(),
+    // Shows an "early draft" notice on the page. Unlike posts, principle pages are always built.
+    earlyDraft: z.boolean().default(true),
+  }),
+});
+
+export const collections = { posts, principles };

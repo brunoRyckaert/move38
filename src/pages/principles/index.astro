@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import PrincipleCards from '../../components/PrincipleCards.astro';
+import { getPrinciples } from '../../principles';
+import { href } from '../../config';
+
+const principles = await getPrinciples();
+---
+<Base title="Principles" description="The eight principles behind Move 38: how I try to play after AI has surprised us.">
+  <h1>Principles</h1>
+  <p class="lede">
+    Move 38 is a way of playing, and these are the principles I'm trying to play by. They're a working
+    draft: I expect to rewrite them as I learn, and as readers push back.
+  </p>
+  <PrincipleCards principles={principles} />
+
+  <p class="principles-aside">
+    These are about living with AI. For how I run the project itself, see{' '}
+    <a href={href('about/#how-this-project-works')}>how this project works</a>.
+  </p>
+</Base>

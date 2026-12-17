@@ -12,6 +12,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
 const nav = [
   { label: 'Posts', to: 'posts/' },
+  { label: 'Principles', to: 'principles/' },
   { label: 'About', to: 'about/' },
 ];
 ---
