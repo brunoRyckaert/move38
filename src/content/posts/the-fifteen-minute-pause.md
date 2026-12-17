@@ -3,6 +3,7 @@ title: 'Move 38: The Fifteen-Minute Pause'
 description: 'Everyone talks about the move the machine made. This blog is about what the human does next.'
 date: 2026-11-23
 type: Story
+draft: true
 social: []
 ---
 

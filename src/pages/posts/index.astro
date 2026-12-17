@@ -9,5 +9,5 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
 <Base title="Posts" description="All Move 38 posts.">
   <h1>Posts</h1>
   <p class="lede">Stories, research, experiments and reflections on how we play after the surprise.</p>
-  <PostList posts={posts} />
+  {posts.length > 0 ? <PostList posts={posts} /> : <p class="empty">No posts published yet.</p>}
 </Base>
