@@ -4,7 +4,7 @@ export const SITE = {
   tagline: 'Everyone talks about the move the machine made. This is about what the human does next.',
   description:
     'A blog and living project about how we respond once AI has surprised us: not one action, but the way we work, learn and live from then on.',
-  author: 'Bruno',
+  author: 'Bruno Ryckaert',
   lang: 'en',
 };
 
