@@ -1,0 +1,10 @@
+html:root{--bg:#f6f8ff;--fg:#101b3d;--muted:#4d5878;--line:#dfe5f5;--accent:#1f4fd8;--accent-2:#0b7d8a;--accent-3:#0891b2;--accent-4:#0e7490;--try-bg:#e8eeff;--highlight:rgba(6,182,212,.28);--board:#a9c4ff;--grid:#3558b5;--grad:linear-gradient(120deg,#0f2a7a,#1f4fd8 50%,#0891b2)}
+.wip-banner{background:var(--grad)!important;color:#fff!important}.wip-banner strong{color:#fff}
+.share{background:var(--grad)!important;color:#fff!important}.share h2{color:#fff!important;opacity:.9}
+.site-header{border-image:var(--grad) 1!important}
+.button{background:var(--grad)!important;color:#fff!important}
+.prose h2::before{background:var(--grad)!important}
+html:root{--bg:#f7f9ff}
+body::before{content:'';position:absolute;inset:0 0 auto 0;height:620px;z-index:-1;background:radial-gradient(60% 70% at 15% 0%,rgba(31,79,216,.14),transparent 70%),radial-gradient(50% 60% at 90% 10%,rgba(8,145,178,.16),transparent 70%)}
+.highlight{background:var(--grad)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent}
+.post header h1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}

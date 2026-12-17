@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
-import { SITE, href } from '../config';
+import { href } from '../config';
 
 const posts = (await getCollection('posts', ({ data }) => !data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
@@ -10,7 +10,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
 <Base>
   <section class="hero">
     <p class="kicker">Seoul, 2016. Move 37 was the surprise.</p>
-    <h1>{SITE.tagline}</h1>
+    <h1>Everyone talks about the move the machine made. <span class="highlight">This is about what the human does next.</span></h1>
     <p class="lede">
       Move 38 is about how we respond once AI has surprised us: not one clever reply, but the way
       we work, learn and live from then on. It's my own Move 38, worked out in public, and an open

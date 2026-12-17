@@ -9,7 +9,7 @@ const fmt = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', ye
   {posts.map((p) => (
     <li>
       <a href={href(`posts/${p.id}/`)}>
-        <span class="meta"><time datetime={p.data.date.toISOString()}>{fmt.format(p.data.date)}</time> · {p.data.type}</span>
+        <span class="meta"><span class={`chip chip-${p.data.type.toLowerCase().replace(/\s+/g, '-')}`}>{p.data.type}</span> <time datetime={p.data.date.toISOString()}>{fmt.format(p.data.date)}</time></span>
         <span class="title">{p.data.title}</span>
         <span class="desc">{p.data.description}</span>
       </a>

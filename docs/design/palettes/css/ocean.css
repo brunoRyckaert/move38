@@ -1,0 +1,3 @@
+html:root{--bg:#f5f8ff;--fg:#0f1d3a;--muted:#4d5b78;--line:#dfe6f5;--accent:#1f4fd8;--accent-2:#0b8a7d;--accent-3:#ff6b5b;--accent-4:#7c4ddb;--try-bg:#e5eeff;--highlight:rgba(255,107,91,.32);--card-bg:linear-gradient(135deg,#0f1d3a,#1f4fd8);--card-fg:#f0f4ff;--board:#9fc3ff;--grid:#3b62b8}
+.wip-banner{background:linear-gradient(90deg,#ff6b5b,#ff9a76 50%,#ff6b5b)!important;color:#1b0f0f!important}
+.share{background:var(--card-bg)!important}.share h2{color:#ffd166!important}
