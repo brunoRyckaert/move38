@@ -14,7 +14,7 @@ export const SOCIAL: { name: string; url: string }[] = [
   { name: 'Bluesky', url: '' },
   { name: 'Mastodon', url: '' },
   { name: 'Substack', url: '' },
-  { name: 'GitHub', url: '' },
+  { name: 'GitHub', url: 'https://github.com/brunoRyckaert/move38' },
 ];
 
 export const activeSocial = SOCIAL.filter((s) => s.url);

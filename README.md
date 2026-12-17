@@ -56,7 +56,7 @@ Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
 One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
 **Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
 
-The site is served at `https://<user>.github.io/move38/`. Set the user name in `astro.config.mjs`.
+The site is served at `https://brunoryckaert.github.io/move38/`.
 For a custom domain, add `public/CNAME` and set `SITE_URL` and `BASE_PATH=/` in the workflow.
 
 ## License
