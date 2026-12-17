@@ -65,6 +65,9 @@ repository named `<owner>.github.io`). Local builds use `http://localhost:4321/`
 1. Point the domain's DNS at GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)).
 2. In **Settings → Pages → Custom domain**, enter the domain and save. Don't commit a
    `public/CNAME` file: with GitHub Actions deploys it is ignored, and the setting is what counts.
+   HTTPS is handled by GitHub: once the DNS check passes, it requests a free certificate (from
+   Let's Encrypt) and renews it for you. That can take up to 24 hours; when it's ready, tick
+   **Enforce HTTPS** on the same page.
 3. In **Settings → Secrets and variables → Actions → Variables**, add two repository variables:
    - `SITE_URL`: the full address, e.g. `https://example.com`
    - `BASE_PATH`: `/`
