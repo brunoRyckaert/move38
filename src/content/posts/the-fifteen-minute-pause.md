@@ -59,6 +59,8 @@ My Move 38 isn't one clever reply. It's how I choose to carry on after that mome
 
 We've been here before. Steam power and mechanised looms put skilled hand weavers out of work. Electricity changed factories, but the big gains went to those who redesigned how they worked around it, not those who just swapped one motor for another. The internet emptied out some trades and created others that didn't exist before. Each shift was painful for many people. Learning the new tool often helped, but it wasn't always enough. Many weavers did nothing wrong and still lost their living.
 
+Nobody should be blamed for being hit by a change, or for lacking the time or money to adapt. But if I can see it coming and have room to move, looking away is a choice too. For myself, I know I need to keep adapting, and keep finding where I can add value.
+
 This blog is part of my Move 38. Writing it is how I'm working it out in public.
 
 It won't be only about me, though, and it won't be only stories. Some posts will be people's Move 37 moments and what they did next. Others will dig into research like the Go study, try out experiments with AI, or ask questions I don't have answers to yet. The common thread is Move 38 as a way of playing, not a single move: how we carry on after the surprise, what we change, what we keep, and which unexamined rules we finally let go of.
@@ -74,7 +76,7 @@ And none of it is finished. This blog starts as a working draft, not a polished 
 
 </div>
 
-Then tell me about it. What was your Move 37, and what are you going to play next?
+Then ask yourself: what was my Move 37, and what am I going to play next?
 
 ## Sources
 
