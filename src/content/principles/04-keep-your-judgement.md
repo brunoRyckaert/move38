@@ -8,7 +8,7 @@ The more I hand to AI, the more one thing matters: a person stays in the loop. I
 
 That doesn't mean checking every comma. It means knowing which decisions are mine to make, and making sure I'm still able to make them. If I stop understanding my own work, I haven't gained a tool. I've lost a skill.
 
-Judgement works in the other direction too. Move 37 looked wrong to the experts watching, and it turned out to be a very good move. Researchers later found that after superhuman AI arrived, professional Go players got better, not by copying the machine but by playing more moves nobody had played before ([Shin et al., PNAS 2023](https://arxiv.org/abs/2303.07462)). Some of the rules they'd inherited were never really rules.
+Judgement works in the other direction too. Move 37 looked wrong to the experts watching, and it turned out to be a very good move. Researchers later found that after superhuman AI arrived, professional Go players got better, and that copying AI's moves doesn't explain all of it: they also played more moves nobody had played before ([Shin et al., PNAS 2023](https://arxiv.org/abs/2303.07462)). The way I read it, some of the rules they'd inherited were never really rules.
 
 So keeping my judgement means two things. Don't accept an answer just because AI gave it. And don't reject one just because it breaks a habit. When AI hands me something unexpected, I ask: would this actually fail, or does it just break a rule I've never questioned? Then I decide.
 

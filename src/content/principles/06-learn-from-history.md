@@ -6,7 +6,7 @@ summary: 'Steam, electricity and the internet all reshaped work. Those who learn
 
 We've been through big shifts in how work gets done before. Steam power and mechanised looms put skilled hand weavers out of work. Electricity changed factories. The internet emptied out some trades and created others nobody had imagined.
 
-None of those shifts were painless, and history doesn't tell us exactly what will happen this time. But it does show a pattern. The people and businesses that came out ahead were rarely the ones that resisted the new tool. They were the ones that learned to work with it, and often the ones that rethought how they worked instead of just swapping the old tool for the new one.
+None of those shifts were painless, and history doesn't tell us exactly what will happen this time. Learning the new tool often helped, especially for those who rethought how they worked instead of just swapping the old tool for the new one. But it wasn't always enough. Many weavers did nothing wrong and still lost their living ([Allen, 2016](https://ora.ox.ac.uk/objects/uuid:91793a57-9a64-47cc-8b57-189f1c775939/files/s4t64gn545)).
 
 I'm not a historian, so I'll lean on people who are, and link to what I read. I want to understand what actually happened to workers in those transitions, the hard parts included, and what that might teach us now.
 
