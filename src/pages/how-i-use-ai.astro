@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, href } from '../config';
+---
+<Base title="How I use AI here" description="What AI does on this site, what I do myself, and who answers for the result.">
+  <article class="prose">
+    <h1>How I use AI here</h1>
+    <p class="lede">
+      This site is about living and working with AI, so you should know how much of it AI helped make.
+      The short answer: a lot. But I sign everything off, and I will never let AI take ownership of my work.
+    </p>
+
+    <h2>What AI does</h2>
+    <p>The AI I use for this site is Claude, made by Anthropic. It:</p>
+    <ul>
+      <li>writes first drafts and suggests rewrites</li>
+      <li>looks up sources and checks facts against them</li>
+      <li>reviews posts before they go out</li>
+      <li>builds the website</li>
+    </ul>
+    <p>It drafted this page too, from what I told it.</p>
+
+    <h2>What I do</h2>
+    <ul>
+      <li>I choose what to write about.</li>
+      <li>I bring my own experiences and opinions.</li>
+      <li>I question what isn't true or doesn't sound like me, and rewrite it or have it rewritten.</li>
+      <li>I decide what gets published, and I answer for it.</li>
+    </ul>
+
+    <h2>What that looks like</h2>
+    <p>
+      In a draft about what we can and can't control, AI had me say that it took a surprise for me to notice
+      how uncertain my position was. That wasn't accurate. I already knew. Team changes, lost business or a
+      change in the law could have threatened it too, and AI is just the next in the list. So I put it in my
+      own words, and AI worked those into the text.
+    </p>
+
+    <h2>Where it goes wrong</h2>
+    <p>
+      AI can get facts wrong, and it can put words in my mouth. Catching that is my job, but I'm human. I make
+      mistakes, and sometimes I'm inattentive and let an inaccuracy slip past.
+    </p>
+    <p>
+      I accept that, especially in this early, exploratory phase. If I focused on getting everything perfect,
+      nothing would pass the test and the project would die a silent death. I'd rather publish, and correct
+      what turns out to be wrong. When I change what a published post says, the change is listed at the end of
+      that post. The <a href={`${SITE.repo}/commits/${SITE.branch}`}>full history of the site</a> is public.
+    </p>
+    <p>
+      The thinking behind this is in two of my principles:{' '}
+      <a href={href('principles/keep-your-judgement/')}>Keep your judgement</a> and{' '}
+      <a href={href('principles/keep-revising/')}>Keep revising</a>.
+    </p>
+  </article>
+</Base>
