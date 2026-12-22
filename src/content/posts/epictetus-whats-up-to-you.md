@@ -1,6 +1,6 @@
 ---
 title: "Epictetus: what's up to you"
-description: 'A former slave on the first question to ask when something you never chose changes your life.'
+description: 'When life changes and you had no say in it, what do you ask first? Epictetus, a former slave, had an answer.'
 date: 2027-01-07
 type: Reflection
 series: Stoics on AI
@@ -8,7 +8,7 @@ draft: true
 social: []
 ---
 
-*A former slave on the first question to ask when something you never chose changes your life.*
+*When life changes and you had no say in it, what do you ask first? Epictetus, a former slave, had an answer.*
 
 Nobody asked me whether AI should learn to write code. It just did. I can have opinions about that, but they won't undo it.
 
