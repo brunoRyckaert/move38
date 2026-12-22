@@ -55,17 +55,19 @@ That is the best case for Move 38: not beating the machine, and not giving up, b
 
 Here's mine. My Move 37 didn't happen on a Go board. It happened at work. I'm a software developer, and for me it's mainly been the mechanical part of the job. I no longer write much code. AI writes it for me, and I steer it when it's not going the way I want, point out edge cases it's missed, or add functional context. I know what these tools can do today, and they're only getting better.
 
-My Move 38 isn't one clever reply. It's how I choose to carry on after that moment, and I'm still working it out. More and more, though, it looks like this: embracing AI as a tool, and letting it make me better at my work and richer as a person instead of smaller. That means treating it as an ally, not a competitor or an adversary. Refusing to engage with it doesn't protect us; it just sabotages us. As the saying goes, AI probably won't take your job, but someone using AI might.
+My Move 38 isn't one clever reply. It's how I choose to carry on after that moment, and I'm still working it out. More and more, though, it looks like this: treating AI as an ally, and letting it make me better at my work and richer as a person. Refusing to engage with it doesn't protect us; it just sabotages us.
 
-We've been here before. Steam power and mechanised looms put skilled hand weavers out of work. Electricity changed factories, but the big gains went to those who redesigned how they worked around it, not those who just swapped one motor for another. The internet emptied out some trades and created others that didn't exist before. Each shift was painful for many people. Learning the new tool often helped, but it wasn't always enough. Many weavers did nothing wrong and still lost their living.
+## We've been here before
+
+Steam power and mechanised looms put skilled hand weavers out of work. Electricity changed factories, but the big gains went to those who redesigned how they worked around it, not those who just swapped one motor for another. The internet emptied out some trades and created others that didn't exist before. Each shift was painful for many people. Learning the new tool often helped, but it wasn't always enough. Many weavers did nothing wrong and still lost their living.
 
 Nobody should be blamed for being hit by a change, or for lacking the time or money to adapt. But if I can see it coming and have room to move, looking away is a choice too. For myself, I know I need to keep adapting, and keep finding where I can add value.
 
-This blog is part of my Move 38. Writing it is how I'm working it out in public.
+## Working it out in public
 
-It won't be only about me, though, and it won't be only stories. Some posts will be people's Move 37 moments and what they did next. Others will dig into research like the Go study, try out experiments with AI, or ask questions I don't have answers to yet. The common thread is Move 38 as a way of playing, not a single move: how we carry on after the surprise, what we change, what we keep, and which unexamined rules we finally let go of.
+This blog is part of my Move 38, but it won't be only about me. Some posts will be people's Move 37 moments and what they did next. Others will dig into research like the Go study, try out experiments with AI, or ask questions I don't have answers to yet.
 
-And none of it is finished. This blog starts as a working draft, not a polished product, and it will change as my understanding changes and as ours does, through what readers share back. That's how the Go players improved too: new ideas spread from the machine to them, and then from player to player. This may never be done, and that feels right. Move 38 was never a single move anyway.
+None of it is finished. It will change as my understanding changes, and through what readers share back. That's how the Go players improved too: new ideas spread from the machine to them, and then from player to player. This may never be done, and that feels right. Move 38 was never a single move anyway.
 
 <div class="try">
 
