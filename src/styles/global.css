@@ -10,6 +10,7 @@
   --on-accent: #ffffff;
   --grad: linear-gradient(120deg, #0f2a7a, #1f4fd8 50%, #0891b2);
   --grad-text: var(--grad);
+  --grad-banner: linear-gradient(120deg, #0f2a7a, #1f4fd8 50%, #0e7490);  /* dark enough for small white text */
   --glow: radial-gradient(60% 70% at 15% 0%, rgba(31, 79, 216, 0.14), transparent 70%),
     radial-gradient(50% 60% at 90% 10%, rgba(8, 145, 178, 0.16), transparent 70%);
   --board: #a9c4ff;
@@ -34,6 +35,7 @@
   --accent-4: #5fd4e3;
   --grad: linear-gradient(120deg, #2a4fd0, #3f7bff 50%, #12b5d6);
   --grad-text: linear-gradient(120deg, #9bb8ff, #6fa0ff 45%, #4fd8ea);
+  --grad-banner: linear-gradient(120deg, #2a4fd0, #2f62e6 50%, #0e7490);
   --glow: radial-gradient(60% 70% at 15% 0%, rgba(63, 123, 255, 0.22), transparent 70%),
     radial-gradient(50% 60% at 90% 10%, rgba(18, 181, 214, 0.18), transparent 70%);
   --board: #3558b5;
@@ -54,6 +56,7 @@
     --accent-4: #5fd4e3;
     --grad: linear-gradient(120deg, #2a4fd0, #3f7bff 50%, #12b5d6);
     --grad-text: linear-gradient(120deg, #9bb8ff, #6fa0ff 45%, #4fd8ea);
+    --grad-banner: linear-gradient(120deg, #2a4fd0, #2f62e6 50%, #0e7490);
     --glow: radial-gradient(60% 70% at 15% 0%, rgba(63, 123, 255, 0.22), transparent 70%),
       radial-gradient(50% 60% at 90% 10%, rgba(18, 181, 214, 0.18), transparent 70%);
     --board: #3558b5;
@@ -93,7 +96,7 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
 
 .wip-banner {
   width: 100vw; margin-left: calc(50% - 50vw); padding: 0.6rem 1.25rem; text-align: center;
-  background: var(--grad); color: #fff; font-family: var(--sans); font-size: 0.85rem;
+  background: var(--grad-banner); color: #fff; font-family: var(--sans); font-size: 0.85rem;
 }
 .wip-banner a { color: inherit; white-space: nowrap; }
 
