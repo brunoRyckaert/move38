@@ -30,7 +30,7 @@ In our power, he says, are our opinions, what we reach for, what we want and wha
 
 It's an uncomfortable list. Most of what I'd worry about losing to AI is in the second pile: my job title, my standing as someone who is good at this, the market value of a skill I spent years building. I can influence those things, but I can't guarantee them.
 
-I never could. A reorganisation, a bad year or some other new technology could have taken them just as well. It was easy to forget that while things were going fine. AI may have made the risk bigger, but the certainty was never there. It took a surprise for me to notice.
+I never could, and I knew that. Team changes, lost business, a shift in the market, new legislation, my own health: any of them could have changed my situation, and they're largely outside my control. Now AI is on that list too. It came quickly, but it's just the next one. It's not the first, and it won't be the last.
 
 ## The thing and the story about the thing
 
