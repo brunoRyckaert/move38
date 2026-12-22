@@ -23,9 +23,9 @@ function readPost(source) {
 const escape = (s) =>
   s.replace(/[%\r\n:,]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase().padStart(2, '0')}`);
 
-function warn(file, message) {
+function warn(file, title, message) {
   if (process.env.GITHUB_ACTIONS) {
-    console.log(`::warning file=${escape(file)},title=Post changed without an update note::${message}`);
+    console.log(`::warning file=${escape(file)},title=${title}::${message}`);
   } else {
     console.warn(`${file}: ${message}`);
   }
@@ -42,12 +42,20 @@ while (fields.length > 1) {
   const after = status.startsWith('R') ? fields.shift() : before;
   if (!before.endsWith('.md') || !after.endsWith('.md')) continue;
 
-  const old = readPost(git('show', `${base}:${before}`));
-  const now = readPost(readFileSync(after, 'utf8'));
+  let old, now;
+  try {
+    old = readPost(git('show', `${base}:${before}`));
+    now = readPost(readFileSync(after, 'utf8'));
+  } catch (error) {
+    warnings++;
+    const reason = error.message.split('\n')[0];
+    warn(after, 'Post could not be checked', `Could not read the frontmatter, so update notes were not checked: ${reason}`);
+    continue;
+  }
   if (!old.published || !now.published || old.text === now.text) continue;
   if (now.updates.some((u) => !old.updates.includes(u))) continue;
 
   warnings++;
-  warn(after, 'This published post changed, but `updates` has no new line. Add one if readers should know about the change.');
+  warn(after, 'Post changed without an update note', 'This published post changed, but `updates` has no new line. Add one if readers should know about the change.');
 }
-console.log(warnings ? `${warnings} published post(s) changed without an update note.` : 'No update notes missing.');
+console.log(warnings ? `${warnings} post(s) need a look.` : 'No update notes missing.');
