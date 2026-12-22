@@ -44,7 +44,25 @@ Your post here.
 </div>
 ```
 
-Revising a published post? Add `updated: YYYY-MM-DD`. The full history stays in Git.
+### Update a published post
+
+When you change what a published post says, add a line to `updates` in its frontmatter:
+
+```yaml
+updates:
+  - date: 2027-01-14
+    note: 'Added a reader''s example to the second section.'
+```
+
+The top of the post shows the latest date as "revised", and the list appears at the end with a
+link to the full history on GitHub. Typo fixes don't need a line.
+
+A check on pull requests warns when the title, description or text of a published post changed
+without a new line. It never blocks the merge. To run it yourself, comparing with `main`:
+
+```sh
+npm run check:updates
+```
 
 ## Social links
 

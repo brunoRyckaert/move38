@@ -12,19 +12,33 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 const fmt = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
-const { title, description, date, updated, type, series, social } = post.data;
+const { title, description, date, type, series, social } = post.data;
+const updates = post.data.updates.toSorted((a, b) => b.date.valueOf() - a.date.valueOf());
+const revised = updates[0]?.date;
+const historyUrl = `${SITE.repo}/commits/${SITE.branch}/${post.filePath}`;
 ---
 <Base title={title} description={description} type="article">
   <article class="post">
     <header>
       <p class="meta">
         <span class={`chip chip-${type.toLowerCase().replace(/\s+/g, '-')}`}>{type}</span> <time datetime={date.toISOString()}>{fmt.format(date)}</time>{series && ` · ${series}`}
-        {updated && <> · revised <time datetime={updated.toISOString()}>{fmt.format(updated)}</time></>}
+        {revised && <> · <a href="#updates">revised <time datetime={revised.toISOString()}>{fmt.format(revised)}</time></a></>}
       </p>
       <h1>{title}</h1>
       <p class="byline">by {SITE.author}</p>
     </header>
     <div class="prose"><Content /></div>
+    {updates.length > 0 && (
+      <section class="updates" id="updates" aria-labelledby="updates-title">
+        <h2 id="updates-title" class="section-title">Updates</h2>
+        <ul>
+          {updates.map((u) => (
+            <li><time datetime={u.date.toISOString()}>{fmt.format(u.date)}</time> <span>{u.note}</span></li>
+          ))}
+        </ul>
+        <p><a href={historyUrl} target="_blank" rel="noopener">See every change on GitHub</a></p>
+      </section>
+    )}
     <footer class="post-footer">
       {social.length > 0 && (
         <p class="discuss">

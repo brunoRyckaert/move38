@@ -32,6 +32,8 @@ or a contribution it is whoever is doing that work.
 ## Content
 - Posts live in `src/content/posts/`. Keep `draft: true` until the author says a post is
   ready to publish.
+- When you change what a published post says, add a dated line to its `updates` list (see
+  README, "Update a published post"). Typo fixes don't need one.
 - Write in the author's voice, plain and personal, from their perspective. Verify facts and
   cite sources.
 
