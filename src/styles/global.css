@@ -103,7 +103,11 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
   border-image: var(--grad) 1;
 }
 .brand { display: flex; align-items: center; gap: 0.55rem; color: var(--fg); text-decoration: none; font-weight: 750; font-size: 1.1rem; }
-.site-header nav { display: flex; gap: 1.1rem; font-size: 0.9rem; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; font-size: 0.9rem; margin-left: auto; }
+/* Small screens: logo and theme switch on the first row, menu on the second. */
+@media (max-width: 36rem) {
+  .site-header nav { order: 1; width: 100%; margin-left: 0; }
+}
 .site-header nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
 .site-header nav a:hover { color: var(--accent); }
 .site-header nav a[aria-current='page'] { color: var(--fg); box-shadow: inset 0 -2px 0 var(--accent); }
@@ -163,6 +167,14 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
 .prose img { max-width: 100%; height: auto; }
 .try { background: var(--try-bg); border-left: 4px solid var(--accent-2); padding: 0.4rem 1.25rem; margin: 2rem 0; border-radius: 0 12px 12px 0; }
 .try strong:first-child { color: var(--accent-2); }
+.post .meta a { color: inherit; }
+.updates { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 0.9rem; }
+.updates h2 { margin: 0 0 0.75rem; }
+.updates ul { list-style: none; padding: 0; margin: 0; }
+.updates li { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-bottom: 0.5rem; }
+.updates time { color: var(--muted); min-width: 9.5rem; }
+.updates span { flex: 1 1 15rem; }
+.updates p { margin: 0.75rem 0 0; }
 .post-footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 0.9rem; }
 
 .social { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
@@ -179,7 +191,6 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
 .theme-switch button:hover { color: var(--fg); }
 .theme-switch button[aria-pressed='true'] { background: var(--grad); color: #fff; }
 .theme-switch svg { width: 0.95rem; height: 0.95rem; }
-.site-header nav { align-items: center; }
 
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 

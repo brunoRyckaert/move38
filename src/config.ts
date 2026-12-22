@@ -6,6 +6,9 @@ export const SITE = {
     'A blog and living project about how we respond once AI has surprised us: not one action, but the way we work, learn and live from then on.',
   author: 'Bruno Ryckaert',
   lang: 'en',
+  // Public repository and branch, used to link each post to its full history.
+  repo: 'https://github.com/brunoRyckaert/move38',
+  branch: 'main',
 };
 
 // Social channels. Leave `url` empty to hide a channel until the handle exists.
@@ -14,7 +17,7 @@ export const SOCIAL: { name: string; url: string }[] = [
   { name: 'Bluesky', url: '' },
   { name: 'Mastodon', url: '' },
   { name: 'Substack', url: '' },
-  { name: 'GitHub', url: 'https://github.com/brunoRyckaert/move38' },
+  { name: 'GitHub', url: SITE.repo },
 ];
 
 export const activeSocial = SOCIAL.filter((s) => s.url);

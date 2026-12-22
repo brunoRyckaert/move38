@@ -4,6 +4,9 @@ description: 'Everyone talks about the move the machine made. This blog is about
 date: 2026-12-22
 type: Story
 draft: false
+updates:
+  - date: 2026-12-22
+    note: Shortened the last section and added headings.
 social: []
 ---
 

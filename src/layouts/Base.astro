@@ -53,8 +53,8 @@ const nav = [
           <a href={href(n.to)} aria-current={path.startsWith('/' + n.to.replace(/\/$/, '')) ? 'page' : undefined}>{n.label}</a>
         ))}
         <a href={href('rss.xml')}>RSS</a>
-        <ThemeSwitch />
       </nav>
+      <ThemeSwitch />
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer">

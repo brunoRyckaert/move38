@@ -8,7 +8,9 @@ const posts = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.coerce.date(),
-    updated: z.coerce.date().optional(),
+    // Changes to the content since publication. Shown at the end of the post; the latest date is
+    // also shown at the top. One readable line each; typo fixes don't need one.
+    updates: z.array(z.object({ date: z.coerce.date(), note: z.string().trim().min(1) })).default([]),
     type: z
       .enum(['Story', 'Research', 'Experiment', 'Reflection', 'Reader contribution', 'Expert perspective'])
       .default('Reflection'),
