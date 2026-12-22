@@ -95,6 +95,7 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
   width: 100vw; margin-left: calc(50% - 50vw); padding: 0.6rem 1.25rem; text-align: center;
   background: var(--grad); color: #fff; font-family: var(--sans); font-size: 0.85rem;
 }
+.wip-banner a { color: inherit; white-space: nowrap; }
 
 .site-header {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
