@@ -42,7 +42,7 @@ Say AI wrote a piece of code in fifteen minutes that would have taken me an afte
 
 That doesn't mean a conclusion like that is always wrong, or that the pain is imaginary. If you lose your income, a better attitude won't pay the rent. Pulling the fact and the conclusion apart doesn't solve the problem, but it can show you what the problem actually is. That's where you can start doing something about it.
 
-## This isn't giving up
+## This isn't giving up, it's choosing your focus
 
 "Focus on what you control" can sound like a polite way of saying "sit down and accept it". Epictetus had a better picture, and it happens to be about a game. In the *Discourses* he compares life to playing dice:
 
