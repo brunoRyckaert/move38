@@ -38,9 +38,9 @@ A few pages later comes his most famous line:
 
 > Men are disturbed not by the things which happen, but by the opinions about the things.
 
-"AI can write this code" is a thing that happened. "So I'm not worth much any more" is an opinion about it. When the surprise hits, the two arrive together and feel like one fact. They aren't. The first I can check: is the code any good? The second I can question: does that really follow?
+Say AI writes a piece of code in a minute that would have taken me an afternoon. That's what happened. "So I'm not worth much any more" is what I make of it. The two come so close together that they feel like one thing, but only the first is a fact. The second is a conclusion I jumped to. Writing that code was only part of my job: someone still has to know what to ask for, and notice what's missing.
 
-That doesn't mean the opinion is always wrong, or that the pain is imaginary. If you lose your income, a better attitude won't pay the rent. Pulling the two apart doesn't solve the problem, but it can show you what the problem actually is. That's where you can start doing something about it.
+That doesn't mean a conclusion like that is always wrong, or that the pain is imaginary. If you lose your income, a better attitude won't pay the rent. Pulling the fact and the conclusion apart doesn't solve the problem, but it can show you what the problem actually is. That's where you can start doing something about it.
 
 ## This isn't giving up
 
