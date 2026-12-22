@@ -10,7 +10,7 @@ social: []
 
 *When life changes and you had no say in it, what do you ask first? Epictetus, a former slave, had an answer.*
 
-Nobody asked me whether AI should learn to write code. It just did. I can have opinions about that, but they won't undo it.
+I had no part in the rise of AI, or in it learning to write code. That was outside my sphere of influence. I can have opinions about it, but they won't undo it.
 
 So what is left for me to decide? A man who was born nearly two thousand years ago put that question at the start of his teaching.
 
@@ -58,7 +58,7 @@ When I sort my own situation, it looks something like this.
 
 **Up to me:** whether I learn to work with it, and how closely I look at what it gives me before I say yes. When it misses an edge case, it's up to me to point that out. So is looking for where I can still add something.
 
-Some things sit in between. I can't decide how my work will change, but I can have a say in it. Then the effort goes in my pile and the result goes in the other. I can do my part well and still not get the outcome I wanted. But my part is where I can act.
+Some things sit in between: inside my sphere of influence, but not under my control. I can't decide how my work will change, but I can have a say in it. Then the effort goes in my pile and the result goes in the other. I can do my part well and still not get the outcome I wanted. But my part is where I can act.
 
 <div class="try">
 
