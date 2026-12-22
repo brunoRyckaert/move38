@@ -10,15 +10,15 @@ social: []
 
 *A former slave on the first question to ask when something you never chose changes your life.*
 
-Nobody asked me whether AI should learn to write code. It just did. I can have opinions about how fast it's going or who profits from it, but none of them will make it unlearn what it knows.
+Nobody asked me whether AI should learn to write code. It just did. I can have opinions about that, but they won't undo it.
 
-So what is left for me to decide? A man who was born nearly two thousand years ago built his whole philosophy around that question.
+So what is left for me to decide? A man who was born nearly two thousand years ago put that question at the start of his teaching.
 
 ## A man who chose very little
 
-Epictetus was born in the 50s AD in Hierapolis, in what is now Turkey. He was a slave in the household of Epaphroditus, a powerful official at Nero's court. He walked with a limp. Some accounts blame illness, others a cruel master. He eventually gained his freedom and started teaching philosophy, until the emperor Domitian banned philosophers and he had to leave Rome. He started again in Nicopolis, in Greece, and ran a school there.
+Epictetus was born in the 50s AD in Hierapolis, in what is now Turkey. He was a slave in the household of Epaphroditus, a powerful official at Nero's court. He walked with a limp. He eventually gained his freedom and started teaching philosophy, until the emperor Domitian banned philosophers and he had to leave Rome. He started again in Nicopolis, in Greece, and ran a school there.
 
-His body, his freedom, the city he lived in: for much of his life, other people decided. If anyone had the right to say that nothing was up to him, it was Epictetus. He taught the opposite.
+His body, his freedom, the city he lived in: for much of his life, other people decided. If anyone had the right to say that nothing was up to him, it was Epictetus. He taught that something always was.
 
 ## Two piles
 
@@ -28,7 +28,7 @@ His student Arrian wrote down his teaching, and the short handbook made from it,
 
 In our power, he says, are our opinions, what we reach for, what we want and what we avoid. Not in our power are our body, our property, our reputation and our position.
 
-It's an uncomfortable list. Most of what I'd worry about losing to AI is in the second pile: my job title, my standing as someone who is good at this, the market value of a skill I spent years building. I can influence those things, but I can't guarantee them, and I never could. AI didn't take that certainty away from me. It showed me I didn't have it.
+It's an uncomfortable list. Most of what I'd worry about losing to AI is in the second pile: my job title, my standing as someone who is good at this, the market value of a skill I spent years building. I can influence those things, but I can't guarantee them. I couldn't before AI either.
 
 ## The thing and the story about the thing
 
@@ -36,9 +36,9 @@ A few pages later comes his most famous line:
 
 > Men are disturbed not by the things which happen, but by the opinions about the things.
 
-"AI can write this code" is a thing that happened. "So I'm not worth much any more" is an opinion about it. When the surprise hits, the two arrive together and feel like one fact. They aren't, and only the second one is mine to examine.
+"AI can write this code" is a thing that happened. "So I'm not worth much any more" is an opinion about it. When the surprise hits, the two arrive together and feel like one fact. They aren't. The first I can check: is the code any good? The second I can question: does that really follow?
 
-That doesn't mean the opinion is always wrong, or that the pain is imaginary. If you lose your income, a better attitude won't pay the rent. I don't agree with Epictetus all the way here: he says that what isn't in our power doesn't concern us, and I think it can matter a great deal. But I do find it useful to know which of the two I'm fighting.
+That doesn't mean the opinion is always wrong, or that the pain is imaginary. If you lose your income, a better attitude won't pay the rent. Pulling the two apart doesn't solve the problem, but it can show you what the problem actually is. That's where you can start doing something about it.
 
 ## This isn't giving up
 
@@ -46,7 +46,7 @@ That doesn't mean the opinion is always wrong, or that the pain is imaginary. If
 
 > How do I know what the cast will be? But to use carefully and dexterously the cast of the dice, this is my business.
 
-You don't choose the throw. You do choose how to play it, and he expects you to play it well.
+You don't choose the throw, but how you play it is your job. He doesn't promise you'll win.
 
 That brings me back to [Lee Sedol](../the-fifteen-minute-pause/). When he sat down again, Move 37 was already on the board. No amount of thinking could remove it. What was still open was Move 38.
 
@@ -56,17 +56,17 @@ When I sort my own situation, it looks something like this.
 
 **Not up to me:** that AI writes code, how good it gets, how fast it moves, and what companies decide to do with it.
 
-**Up to me:** whether I learn to work with it. Whether I look closely at what it gives me or just wave it through. Whether I speak up when it misses an edge case. Whether I keep asking where I can add value, even when last year's answer no longer holds.
+**Up to me:** whether I learn to work with it, and how closely I look at what it gives me before I say yes. When it misses an edge case, it's up to me to point that out. So is looking for where I can still add something.
 
-The first pile is bigger, and it makes more noise. The second is the only one where my effort is sure to count for something. I still spend time on the first. The difference is that I now try to notice when I'm doing it.
+Some things sit in between. I can't decide how my work will change, but I can have a say in it. Then the effort goes in my pile and the result goes in the other. I can do my part well and still not get the outcome I wanted. But my part is where I can act.
 
 <div class="try">
 
 **Try this.** Think of one thing about AI that's been bothering you. Take a sheet of paper and draw a line down the middle.
 
 1. On the left, write what isn't up to you. On the right, write what is.
-2. Check the left side for opinions dressed up as facts. "They're introducing AI at work" stays. "I'll never keep up" moves to the right, because it's a judgement you can still question.
-3. Pick one thing from the right side and do it this week.
+2. Check the left side for opinions you've written down as facts. "They're introducing AI at work" is a fact, so it stays. "I'll never keep up" is an opinion. Cross it out and write a question on the right instead, such as "What do I need to learn first?"
+3. Pick one thing from the right side and start on it this week.
 
 </div>
 
@@ -77,4 +77,4 @@ Next in this series: Marcus Aurelius, a Roman emperor who studied Epictetus, and
 - [The Enchiridion](https://standardebooks.org/ebooks/epictetus/short-works/george-long/text/the-enchiridion), Epictetus, translated by George Long (chapters 1 and 5)
 - [Discourses, book 2, chapter 5](https://daedalus.umkc.edu/sandbox/perseus/epictetus_eng/page.35.a.php), Epictetus, translated by George Long (the dice)
 - [Epictetus](https://plato.stanford.edu/entries/epictetus/), Stanford Encyclopedia of Philosophy (his life, the limp, Arrian and the handbook)
-- [Epictetus](https://iep.utm.edu/t/epictetu), Internet Encyclopedia of Philosophy (the competing accounts of his limp, the banishment)
+- [Epictetus](https://iep.utm.edu/t/epictetu), Internet Encyclopedia of Philosophy (his banishment from Rome)
