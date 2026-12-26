@@ -105,10 +105,11 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
 .wip-banner {
   width: 100vw; margin-left: calc(50% - 50vw); padding: 0.6rem 1.25rem; text-align: center;
   color: #fff; font-family: var(--sans); font-size: 0.85rem;
-  /* The shade is strongest where the centred text ends, then eases off towards the edge on wide screens. */
-  background: linear-gradient(90deg, var(--shade-0), var(--shade-1) calc(12.5% + 3rem), var(--shade-2) calc(25% + 6rem),
-    var(--shade-3) calc(37.5% + 9rem), var(--shade-4) calc(50% + 12rem), var(--shade-4) calc(50% + 19rem),
-    var(--shade-3) calc(65% + 13.5rem), var(--shade-2) 100%), var(--grad);
+  /* Strongest where the centred text ends (about 22rem from the middle, so adjust this if the text gets
+     longer), then easing off on wide screens. min() keeps the text covered on phones and at larger text sizes. */
+  background: linear-gradient(90deg, var(--shade-0), var(--shade-1) min(12.5% + 3rem, 21%), var(--shade-2) min(25% + 6rem, 43%),
+    var(--shade-3) min(37.5% + 9rem, 64%), var(--shade-4) min(50% + 12rem, 85%), var(--shade-4) calc(50% + 19rem),
+    var(--shade-3) calc(60% + 24rem), var(--shade-2) calc(70% + 29rem)), var(--grad);
 }
 .wip-banner a { color: inherit; white-space: nowrap; }
 
