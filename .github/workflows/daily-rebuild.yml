@@ -1,0 +1,21 @@
+name: Daily rebuild
+
+# Publishes posts on their date (see README → Schedule a post) by starting the deploy workflow.
+# It's a separate workflow because GitHub disables scheduled workflows in public repositories
+# after 60 days without activity. That way, deploys on merge aren't disabled along with it.
+on:
+  # Early morning in Belgium, and off the hour because GitHub delays scheduled runs most at the
+  # start of the hour.
+  schedule:
+    - cron: '17 5 * * *' # daily, 05:17 UTC
+
+permissions:
+  actions: write # to start the deploy workflow
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}

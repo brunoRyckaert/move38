@@ -4,6 +4,7 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { parse } from 'yaml';
+import { isPublished } from '../src/published.ts';
 
 const POSTS = 'src/content/posts/';
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8' });
@@ -13,7 +14,7 @@ function readPost(source) {
   if (!match) throw new Error('no frontmatter found');
   const data = parse(match[1]) ?? {};
   return {
-    published: data.draft !== true,
+    published: isPublished({ draft: data.draft, date: new Date(data.date) }, new Date()),
     text: JSON.stringify([data.title, data.description, match[2].replace(/\r\n/g, '\n').trim()]),
     updates: (data.updates ?? []).map((u) => JSON.stringify([u.date, u.note])),
   };

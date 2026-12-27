@@ -5,6 +5,7 @@ on:
     paths:
       - 'src/content/posts/**'
       - 'scripts/check-post-updates.mjs'
+      - 'src/published.ts'
       - '.github/workflows/post-updates.yml'
 
 permissions:
