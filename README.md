@@ -15,6 +15,7 @@ npm install
 npm run dev      # http://localhost:4321/
 npm run build    # static site in dist/
 npm run check    # type-check .astro and .ts files
+npm test         # check that drafts and scheduled posts stay hidden
 ```
 
 ## Write a post
