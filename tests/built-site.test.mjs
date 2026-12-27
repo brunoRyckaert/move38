@@ -27,6 +27,9 @@ before(() => {
     cpSync(join(root, name), join(site, name), { recursive: true });
   }
   symlinkSync(join(root, 'node_modules'), join(site, 'node_modules'), 'dir');
+  // Astro caches content in node_modules by default, which is the real one here.
+  const config = join(site, 'astro.config.mjs');
+  writeFileSync(config, readFileSync(config, 'utf8').replace('defineConfig({', "defineConfig({\n  cacheDir: './.cache',"));
 
   // Only the test posts, so the "Latest" list on the home page always has room for them.
   const posts = join(site, 'src/content/posts');

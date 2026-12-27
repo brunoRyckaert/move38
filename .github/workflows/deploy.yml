@@ -3,10 +3,6 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
-  # Publishes posts on their date (see README → Schedule a post). Early morning in Belgium, and
-  # off the hour because GitHub delays scheduled runs most at the start of the hour.
-  schedule:
-    - cron: '17 5 * * *' # daily, 05:17 UTC
   workflow_dispatch:
 
 permissions:

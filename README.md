@@ -53,9 +53,13 @@ morning at 05:17 UTC (06:17 in Belgium in winter, 07:17 in summer), and the post
 first build on or after its date.
 
 - The repository is public, so the post's text can be read on GitHub as soon as it is pushed.
-- GitHub can start a scheduled run late or occasionally skip one, and turns the schedule off after 60 days without activity
-  in the repository. Turn it back on under **Actions → Deploy to GitHub Pages**.
-- To publish straight away, set `date` to today and merge, or use **Run workflow** on that same page.
+- Use a date without a time. It counts from midnight UTC, which is 01:00 in Belgium in winter and
+  02:00 in summer.
+- GitHub can start a scheduled run late or occasionally skip one, and disables the daily rebuild
+  after 60 days without activity in the repository. Enable it again under **Actions → Daily rebuild**.
+  Deploys on merge are a separate workflow, so they keep working.
+- To publish straight away, set `date` to today and merge. If a scheduled post didn't appear, use
+  **Actions → Deploy to GitHub Pages → Run workflow**.
 
 ### Update a published post
 
@@ -83,8 +87,8 @@ Fill in the handles in `src/config.ts`. Empty entries stay hidden.
 
 ## Deploy
 
-Every push to `main` builds and deploys via `.github/workflows/deploy.yml`, and so does a daily
-run that publishes scheduled posts.
+Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
+`.github/workflows/daily-rebuild.yml` starts that same workflow every morning to publish scheduled posts.
 One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
 **Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
 
@@ -116,6 +120,8 @@ To build for a different address than the Pages settings give, add repository va
 Pages settings and variables aren't copied to forks, so a fork deploys to its own `github.io`
 address. In the fork, enable workflows in the **Actions** tab, set **Settings → Pages → Source**
 to **GitHub Actions**, and update the owner-specific details in `src/config.ts` and the About page.
+GitHub disables scheduled workflows in forks by default, so enable **Daily rebuild** separately if
+you want to schedule posts.
 
 ## License
 
