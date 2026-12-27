@@ -29,7 +29,7 @@ description: 'One sentence shown in lists, RSS and link previews.'
 date: 2027-01-07
 type: Reflection        # Story | Research | Experiment | Reflection | Reader contribution | Expert perspective
 series: Stoics on AI    # optional
-draft: true             # drafts are not built; remove when ready
+draft: true             # drafts are never built, whatever the date; remove when ready
 social:                 # optional: where the post is discussed
   - name: LinkedIn
     url: https://www.linkedin.com/posts/...
@@ -43,6 +43,18 @@ Your post here.
 
 </div>
 ```
+
+### Schedule a post
+
+Set `date` to the day it should appear, remove `draft: true` and merge. Until then the post is
+left out of the site: no page, no place in the lists or the RSS feed. The site is rebuilt every
+morning at 05:17 UTC (06:17 in Belgium in winter, 07:17 in summer), and the post appears with the
+first build on or after its date.
+
+- The repository is public, so the post's text can be read on GitHub as soon as it is pushed.
+- GitHub can start a scheduled run late or occasionally skip one, and turns the schedule off after 60 days without activity
+  in the repository. Turn it back on under **Actions → Deploy to GitHub Pages**.
+- To publish straight away, set `date` to today and merge, or use **Run workflow** on that same page.
 
 ### Update a published post
 
@@ -70,7 +82,8 @@ Fill in the handles in `src/config.ts`. Empty entries stay hidden.
 
 ## Deploy
 
-Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
+Every push to `main` builds and deploys via `.github/workflows/deploy.yml`, and so does a daily
+run that publishes scheduled posts.
 One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
 **Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
 

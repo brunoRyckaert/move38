@@ -13,7 +13,8 @@ function readPost(source) {
   if (!match) throw new Error('no frontmatter found');
   const data = parse(match[1]) ?? {};
   return {
-    published: data.draft !== true,
+    // Same rule as src/posts.ts: a post dated in the future isn't published yet.
+    published: data.draft !== true && !(new Date(data.date) > new Date()),
     text: JSON.stringify([data.title, data.description, match[2].replace(/\r\n/g, '\n').trim()]),
     updates: (data.updates ?? []).map((u) => JSON.stringify([u.date, u.note])),
   };
