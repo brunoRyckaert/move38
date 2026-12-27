@@ -99,8 +99,9 @@ h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
   content: ''; display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%;
   background: var(--grad); margin-right: 0.45em; vertical-align: 0.1em;
 }
-.skip { position: absolute; left: -999px; }
-.skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: 0.5rem; }
+.skip { position: absolute; left: 1rem; top: 1rem; background: var(--bg); padding: 0.5rem; }
+/* Clipped rather than moved off-screen: the body is centred, so on very wide screens "off-screen" is still in view. */
+.skip:not(:focus) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .wip-banner {
   width: 100vw; margin-left: calc(50% - 50vw); padding: 0.6rem 1.25rem; text-align: center;
