@@ -48,14 +48,14 @@ Your post here.
 ### Schedule a post
 
 Set `date` to the day it should appear, remove `draft: true` and merge. Until then the post is
-left out of the site: no page, no place in the lists or the RSS feed. The site is rebuilt every
-morning at 05:17 UTC (06:17 in Belgium in winter, 07:17 in summer), and the post appears with the
-first build on or after its date.
+left out of the site: no page, no place in the lists or the RSS feed. The site is rebuilt
+four times every morning, at 00:17, 01:17, 03:17 and 05:17 UTC (add one hour for Belgium in winter,
+two in summer), and the post appears with the first build on or after its date.
 
 - The repository is public, so the post's text can be read on GitHub as soon as it is pushed.
 - Use a date without a time. It counts from midnight UTC, which is 01:00 in Belgium in winter and
   02:00 in summer.
-- GitHub can start a scheduled run late or occasionally skip one, and disables the daily rebuild
+- GitHub can start a scheduled run hours late or skip one, which is why there are four. It disables the daily rebuild
   after 60 days without activity in the repository. Enable it again under **Actions → Daily rebuild**.
   Deploys on merge are a separate workflow, so they keep working.
 - To publish straight away, set `date` to today and merge. If a scheduled post didn't appear, use
@@ -88,7 +88,7 @@ Fill in the handles in `src/config.ts`. Empty entries stay hidden.
 ## Deploy
 
 Every push to `main` builds and deploys via `.github/workflows/deploy.yml`.
-`.github/workflows/daily-rebuild.yml` starts that same workflow every morning to publish scheduled posts.
+`.github/workflows/daily-rebuild.yml` starts that same workflow several times every morning to publish scheduled posts.
 One-time setup: in the repository, go to **Settings → Pages → Build and deployment** and set
 **Source** to **GitHub Actions**. On GitHub Free, Pages requires a public repository.
 
