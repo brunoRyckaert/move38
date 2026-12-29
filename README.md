@@ -49,7 +49,7 @@ Your post here.
 
 Set `date` to the day it should appear, remove `draft: true` and merge. Until then the post is
 left out of the site: no page, no place in the lists or the RSS feed. The site is rebuilt every
-night at 00:17 UTC (01:17 in Belgium in winter, 02:17 in summer), and the post appears with the
+night at 00:34 UTC (01:34 in Belgium in winter, 02:34 in summer), and the post appears with the
 first build on or after its date.
 
 - The repository is public, so the post's text can be read on GitHub as soon as it is pushed.

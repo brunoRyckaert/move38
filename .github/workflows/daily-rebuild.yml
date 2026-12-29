@@ -7,7 +7,7 @@ on:
   # Soon after midnight UTC, when a new date starts, because GitHub can start a run hours late.
   # Off the hour because GitHub delays scheduled runs most at the start of the hour.
   schedule:
-    - cron: '17 0 * * *' # daily, 00:17 UTC
+    - cron: '34 0 * * *' # daily, 00:34 UTC
 
 permissions:
   actions: write # to start the deploy workflow
