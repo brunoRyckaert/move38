@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import { isPublished } from '../src/published.ts';
 
 // The moment the daily rebuild starts, on a fixed day.
-const now = new Date('2027-01-07T05:17:00Z');
+const now = new Date('2027-01-07T00:17:00Z');
 
 const cases = [
   ['dated yesterday', { date: '2027-01-06' }, true],
